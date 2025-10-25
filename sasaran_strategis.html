@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jurusan Teknologi Informasi - Miftahul Azzahra</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+	<style>
+	#search-toggle {
+	  display: none; 
+	}
+
+	#search-form {
+	  display: none; 
+	}
+
+	#search-toggle:checked ~ #search-form {
+	  display: block; 
+	}
+
+	#search-toggle:checked ~ label[for="search-toggle"] i::before {
+	  content: "\F62A"; /* Kode ikon close */
+	}
+    .col-lg-3 a {
+      text-decoration: none;
+      color: white;
+    }
+    .sejarah {
+      font-family: 'Times New Roman', Times, serif;
+    }
+    .dropcap::first-letter {
+      font-size: 5em;
+      float: left;  
+      margin-right: 10px; 
+      line-height: 1;    
+      font-weight: bold;      
+    }
+
+    ul.konten-utama, 
+    ul.konten-utama li, 
+    ul.konten-utama p, 
+    ul.konten-utama ol {
+      text-align: left !important;
+    }
+
+    ul.konten-utama > li {
+      margin-bottom: 25px; 
+    }
+
+	ul, li, p, ol {
+      text-align: left !important;
+	}
+
+	ol > li {
+      display: list-item !important;
+	}
+	
+    ul.konten-utama ol > li {
+      display: list-item !important;
+      margin-bottom: 10px;
+    }
+
+    footer,
+    .footer {
+      clear: both;
+    }
+	</style>
+	
+</head>
+
+<body>
+	<!--Header-->
+	<div class="bg-primary py-2 text-end text-light">
+		<div class="container d-flex justify-content-end align-items-center position-relative"> 
+
+			<input type="checkbox" id="search-toggle" class="d-none"> 
+
+			<form class="me-2" id="search-form" role="search">
+				<input class="form-control form-control-sm" type="search" placeholder="Cari..." aria-label="Search">
+			</form>
+
+			<a href="https://id-id.facebook.com/teknologiinformasipnp/" target="_blank" class="text-light me-2 fs-4"><i class="bi bi-facebook"></i></a>
+			<a href="https://www.instagram.com/teknologiinformasipnp/" target="_blank" class="text-light me-2 fs-4"><i class="bi bi-instagram"></i></a>
+			<a href="https://www.youtube.com/channel/UCVJaT9nv7dFvOis36TNA_Iw" target="_blank" class="text-light me-2 fs-4"><i class="bi bi-youtube"></i></a>
+			
+			<label for="search-toggle" class="text-light fs-4" style="cursor: pointer;"> <i class="bi bi-search"></i>
+			</label>
+		</div>
+	</div>
+	
+	<!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <img src="img/logo-ti-pnp-05-1.png" alt="">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+              </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Profile
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="sejarah.html">Sejarah</a></li>
+                <li><a class="dropdown-item" href="visi-misi.html">Visi dan Misi</a></li>
+                <li><a class="dropdown-item" href="tujuan_strategis.html">Tujuan Strategis</a></li>
+                <li><a class="dropdown-item" href="sasaran_strategis.html">Sasaran Strategis</a></li>
+                <li><a class="dropdown-item" href="struktur_organisasi.html">Struktur Organisasi</a></li>
+                <li><a class="dropdown-item" href="pimpinan_jurusan.html">Pimpinan Jurusan</a></li>
+                <li><a class="dropdown-item" href="dosen-staf_pengajar.html">Dosen / Staf Pengajar</a></li>
+                <li><a class="dropdown-item" href="fasilitas.html">Fasilitas</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Program Studi
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="prodi-d4-trpl.html">D4-Teknologi Rekayasa Perangkat Lunak</a></li>
+              <li><a class="dropdown-item" href="prodi-d4-animasi.html">D4-Animasi</a></li>
+              <li><a class="dropdown-item" href="prodi-d3-mi.html">D3-Manajemen Informatika</a></li>
+              <li><a class="dropdown-item" href="prodi-d3-tk.html">D3-Teknik Komputer</a></li>
+              <li><a class="dropdown-item" href="prodi-d3-si-tanahdatar.html">D3-Sistim Informasi (PSDKU Tanah Datar)</a></li>
+              <li><a class="dropdown-item" href="prodi-d3-mi-pelalawan.html">D3-Manajemen Informatika (PSDKU Pelalawan)</a></li>
+              <li><a class="dropdown-item" href="prodi-d3-tk-solokselatan.html">D3-Teknik Komputer (PSDKU Solok Selatan)</a></li>
+              <li><a class="dropdown-item" href="prodi-d2-ajk.html">D2-Administrasi Jaringan Komputer</a></li>
+            </ul>
+          </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Akademik
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="akademik-akreditasi.html">Akreditasi</a></li>
+              <li><a class="dropdown-item" href="akademik-kalender.html">Kalender Akademik</a></li>
+              <li><a class="dropdown-item" href="akademik-sop.html">SOP - Panduan</a></li>
+              <li><a class="dropdown-item" href="akademik-ukt.html">Uang Kuliah Tunggal</a></li>
+              <li><a class="dropdown-item" href="akademik-prestasi.html">Prestasi Mahasiswa</a></li>
+            </ul>
+			</li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Penelitian & Kerja Sama
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="penelitian-jurnal.html">Jurnal</a></li>
+              <li><a class="dropdown-item" href="kerjasama-academy.html">Academy</a></li>
+            </ul>
+			</li>
+            <li class="nav-item dropdown">
+               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Hubungi Kami
+               </a>
+               <ul class="dropdown-menu">
+                 <li><a class="dropdown-item" href="hubungi-kami.html">Hubungi Kami</a></li>
+                 <li><a class="dropdown-item" href="saran-masukan.html">Saran dan Masukan</a></li>
+                 <li><a class="dropdown-item" href="chatbot.html">Chatbot Interaktif</a></li>
+               </ul>
+             </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+	
+	<!--Sasaran Strategis-->
+    <div class="bg-secondary pt-4 pb-4">
+        <div class="container">
+          <div class="row justify-content-between">
+            <div class="col-8">
+              <h3 class="sejarah">Sasaran Strategis</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center container pt-4 pb-5 text-secondary">      
+	<ul>
+        <li>
+            <strong>Tata Pamong, Tata Kelola, dan Kerjasama</strong>
+            <p>Sasaran-sasaran strategis yang dikembangkan untuk keunggulan ini dijelaskan sebagai berikut,</p>
+            <ol type="a">
+                <li>Peningkatan Sistem Tata Pamong</li>
+                <li>Pengembangan sistem informasi terpadu</li>
+                <li>Penguatan Kerjasama</li>
+                <li>Program peningkatan kualitas kelembagaan</li>
+            </ol>
+        </li>
+        <br>
+        <li>
+            <strong>Mahasiswa</strong>
+            <p>Sasaran trategis yang akan di dilaksanakan adalah:</p>
+            <ol type="a">
+                <li>Menyediakan sarana dan prasarana/fasilitas untuk kegiatan mahasiswa.</li>
+                <li>Bimbingan teknis/workshop bagi mahaiswa dan dosen pembimbing tentang program mahasiswa wirausaha dan program – program dari belmawa.</li>
+                <li>Peningkatan Kapasitas Kepemimpinan Mahasiswa</li>
+                <li>Bantuan Pendidikan kepada Mahasiswa</li>
+            </ol>
+        </li>
+        <br>
+        <li>
+            <strong>Sumber Daya Manusia</strong>
+            <p>Untuk mewujudkan keunggulan sumber daya manusia tersebut perlu ditetapkan sasaran strategis sebagai berikut:</p>
+            <ol type="a">
+                <li>Peningkatan Kompetensi dan Kecukupan Tenaga Akademik/Dosen</li>
+                <li>Peningkatan Kompetensi dan Kecukupan Tenaga Kependidikan</li>
+            </ol>
+        </li>
+		<br>
+        <li>
+            <strong>Sarana Prasarana</strong>
+            <p>Sasaran-sasaran strategis untuk membangun keunggulan sarana dan prasarana mesti dilakukan, dengan uraian seperti dijelaskan pada bagian berikut ini:</p>
+            <ol type="a">
+                <li>Modernisasi peralatan pembelajaran dan penelitian</li>
+                <li>Peningkatan efektifitas pemeliharaan dan keberlanjutan infrastruktur untuk keberlangsungan pembelajaran dan penelitian</li>
+            </ol>
+        </li>
+		<br>
+        <li>
+            <strong>Pendidikan</strong>
+            <p>Sasaran strategis untuk membangun keunggulan pendidikan dapat dijelaskan sebagai berikut:</p>
+            <ol type="a">
+                <li>Peningkatan Kualitas Lulusan</li>
+                <li>Penguatan penyelenggaraan pembelajaran berbasis <em>resource sharing</em> di level nasional dan internasional (<em>credit transfer, credit earning, double degree/joint degree, student exchange</em>, dan pertukaran dosen)</li>
+                <li>Penguatan pembelajaran dengan projek base learning yang berbasiskan <em>teaching industry</em> dan <em>teaching factory</em> dan didukung dengan pendanaan.</li>
+            </ol>
+        </li>
+		<br>
+        <li>
+            <strong>Penelitian</strong>
+            <p>Untuk mencapai hal tersebut, maka terdapat dua sasaran strategis yang harus dicapai: yaitu penguatan proses bisnis pada kelembagaan P3M serta peningkatan kualitas output penelitian terapan.</p>
+            <ol type="a">
+                <li>Penguatan proses bisnis pada kelembagaan</li>
+                <li>Peningkatan kualitas output penelitian</li>
+                <li>Menerapkan mekanisme monitoring kesesuaian penelitian DTPR dengan peta jalan dan penggunaan hasil evaluasi untuk perbaikan relevansi penelitian dan pengembangan keilmuan program studi</li>
+            </ol>
+        </li>
+		<br>
+        <li>
+            <strong>Pengabdian Kepada Masyarakat</strong>
+            <p>Sasaran strategis yang perlu dikembangkan untuk mencapai arah kebijakan pengembangan bidang pengabdian pada masyarakat diantaranya yaitu:</p>
+            <ol type="a">
+                <li>Peningkatan kuantitas dan kualitas PKM berbasis kearifan lokal</li>
+                <li>Memperkuat peran aktif Jurusan Teknologi Informasi dalam kerjasama PKM yang melibatkan multidisiplin ilmu.</li>
+                <li>Menerapkan hasil IPTEK dan Teknologi tepat guna melalui program PKM untuk memecahkan masalah yang ada di masyarakat</li>
+                <li>Menerapkan mekanisme monitoring kesesuaian PKM DTPR dan mahasiswa dengan peta jalan dan penggunaan hasil evaluasi untuk perbaikan relevansi PKM</li>
+            </ol>
+        </li>
+		<br>
+        <li>
+            <strong>Pendanaan</strong>
+            <p>Sasaran strategis dalam bidang pendanaan adalah:</p>
+            <ol type="a">
+                <li>Pengembangan sumber pendanaan Politeknik Negeri Padang</li>
+                <li>Penguatan Sistem Perencanaan, Penganggaran dan Monev PNP</li>
+            </ol>
+        </li>
+    </ul>
+    </div>
+
+	<!--Footer-->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0"> <img src="img/logoti3-white.png" alt="Logo TI White" class="mb-3"> <p>
+                Kampus Politeknik Negeri Padang, <br>
+                Limau Manis Padang <br>
+                Kode Pos : 25176 <br>
+                Phone : 0751-72590
+              </p>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+              <h5>OUR ACADEMY</h5>
+              <ul class="list-unstyled">
+                <li><a href="https://ti.pnp.ac.id/mikrotikacademy/" target="_blank" class="text-light text-decoration-none">> Mikrotik Academy</a></li>
+                <li><a href="https://www.redhat.com/en/services/training/red-hat-academy" target="_blank" class="text-light text-decoration-none">> RedHat Academy</a></li>
+                <li><a href="https://academy.oracle.com/" target="_blank" class="text-light text-decoration-none">> Oracle Academy</a></li>
+                <li><a href="https://aws.amazon.com/education/awseducate/" target="_blank" class="text-light text-decoration-none">> AWS Educate</a></li>
+                <li><a href="https://www.netacad.com/" target="_blank" class="text-light text-decoration-none">> Cisco Networking Academy</a></li>
+                <li><a href="https://learningpath.microsoft.com/" target="_blank" class="text-light text-decoration-none">> Microsoft IT Academy </a></li>
+              </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+              <h5>USEFULL LINKS</h5>
+              <ul class="list-unstyled">
+                <li><a href="kerjasama-academy.html" class="text-light text-decoration-none">> Academy</a></li>
+                <li><a href="akademik-akreditasi.html" class="text-light text-decoration-none">> Akreditasi</a></li>
+                <li><a href="fasilitas.html" class="text-light text-decoration-none">> Fasilitas</a></li>
+                <li><a href="penelitian-jurnal.html" class="text-light text-decoration-none">> Jurnal</a></li>
+                <li><a href="saran-masukan.html" class="text-light text-decoration-none">> Saran dan Masukan</a></li>
+              </ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <h5>FOLLOW US</h5>
+              <a href="https://id-id.facebook.com/teknologiinformasipnp/" target="_blank" class="text-light me-2 fs-4"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/teknologiinformasipnp/" target="_blank" class="text-light me-2 fs-4"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.youtube.com/channel/UCVJaT9nv7dFvOis36TNA_Iw" target="_blank" class="text-light me-2 fs-4"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+          <hr class="my-4"> <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-2 mb-md-0"> &copy; 2025 Miftahul Azzahra-TRPL2B Jurusan Teknologi Informasi Politeknik Negeri Padang
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+              <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+              <a href="#" class="text-light text-decoration-none">Terms of Use</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
